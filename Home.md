@@ -30,6 +30,5 @@ The **Nepali Community of Belleville** website is designed to provide an engagin
 ## 📧 Get Involved  
 If you have any questions or suggestions, feel free to reach out through our [official website](https://nepalicommunityofbelleville.ca) or social media channels.  
 
----  
-🛠️ **Built with ❤️ by the Nepali Community of Belleville**  
+
 
